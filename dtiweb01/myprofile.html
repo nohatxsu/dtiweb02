@@ -1,12 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+  <style>
+    h1{
+      color: #0000ff;
+    }
+    hr{
+      width: 75%;
+    }
+  </style>
+  <link rel="stylesheet" href="./css/style.css">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="เว็บส่วนตัวของ ... Web/Mobile/Desktop/AI Developer"
-    />
+    <meta name="description"content="เว็บส่วนตัวของ ... Web/Mobile/Desktop/AI Developer"/>
     <meta name="keywords" content="Web Mobile Desktop AI Developer" />
     <meta name="author" content="A DTI-SAU" />
     <title>Wichakorn WebDev 2025</title>
@@ -17,12 +23,12 @@
       <img src="./images/favicon.png" alt="A" />
     </div>
     <div>
-      <h1>Wichakorn Maisalee</h1>
-      <span> Web Developer </span>
+      <h1 style="text-align: center;">Wichakorn Maisalee</h1>
+      <span class="wow"> Web Developer </span>
     </div>
     <hr />
     <div>
-      <p>
+      <p class="wow">
         Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste velit
         autem sequi modi voluptatibus ullam, nihil tenetur? Delectus saepe
         necessitatibus quas? Iste facere soluta nam dolore, commodi provident
@@ -30,8 +36,18 @@
       </p>
     </div>
     <hr />
-    <button>
+    <button onclick="showWelcomeMessage()">
         Click me
     </button>
+    <hr />
+    <button onclick="showByeBye()">
+      Click you
+    </button>
+    <script>
+      function showWelcomeMessage() {
+        alert("Welcome to DTI-SAU");
+      }
+    </script>
+    <script src="./js/script.js"></script>
   </body>
 </html>
